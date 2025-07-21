@@ -1,0 +1,36 @@
+# Villager Professions
+## General
+All Professiontokens can be brought by the merchant in your Townhall. Just rightclick a Wandering Villager with one of your choosing and you have a new Villager of the chosen Profession. All Professions need a storage as well as food to function at all. At the start you will have to provide the later yourself. When a profession is chosen an it requires a Tool a Basic Wooden Tool is provied.
+
+## Overview
+### Farmer
+Needed Additional Structures: /
+Work: Hoes Dirt into Farmland, Plants Crops, Harvests Crops
+Needed Tools: Hoe, Cropseeds
+### Lumberjack
+Needed Additional Structures: /
+Work: Chops down trees, replants saplings (Chops only naturally generated Logs)
+Needed Tools: Axe, Saplings
+### Miner
+Needed Additional Structures: Mineshaft
+Work: Digs out a Mineshaft, Fills in Missing Floorblocks, Mines Ores uncovered by the Mineshaft
+Needed Tools: Pickaxe, Cobblestone
+### Druid
+Needed Additional Structures: /
+Work: Gives Crops and Saplings a Grothboost, Fills Mineshafts backup with Stone (and sometimes ore)
+Needed Tools: /
+### Blacksmith
+Needed Additional Structures: Smithy
+Work: Crafts Irontools for other Professions, Smelts Ores, Makes Charcoald
+Needed Tools: /
+### Guard
+Needed Additional Structures: (Guardpost)
+Work: Patroles between Guardpost, Attackes Hostile Mobs, Defends other Villagers (even from Players!!)
+Needed Tools: Sword
+### Chef
+Needed Additional Structures: Kitchen
+Work: Makes Baked Potatoes, Bread, Golden Apples, Makes Charcoal
+Needed Tools: /
+
+## Tips
+What you get first is your choice but some Professions are dependent on otheres like the Blacksmith on the Miner or the Chef on the Farmer. Keep that in Mind
