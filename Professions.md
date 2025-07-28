@@ -32,6 +32,10 @@ Speciality: Works at Night an Sleeps during the Day
 Needed Additional Structures: Kitchen
 Work: Makes Baked Potatoes, Bread, Golden Apples, Makes Charcoal
 Needed Tools: /
+### Rancher
+Needed Additional Structures: Rancherpen
+Work: Breeds Animals, Milks cows, Sheers Sheep, Collect Eggs, Catch Free Animals
+Needed Tools: Leash, Sheer, Buckets
 
 ## Tips
 What you get first is your choice but some Professions are dependent on otheres like the Blacksmith on the Miner or the Chef on the Farmer. Keep that in Mind
