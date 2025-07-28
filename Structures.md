@@ -54,3 +54,11 @@ Needed Blocks: /
 Use: Visit point for Guard on Patroling
 
 Special: No Building just a marker
+### Rancherpen
+Type: Village Structures
+
+Needed Blocks: / 
+
+Use: A place to hold Animals like Cows, Sheeps, Pigs, Goats, Chickens
+
+Special: No Building just fences with the special fencegate
