@@ -68,3 +68,14 @@ Type: Village Structures
 Needed Blocks: Stonecutter (one per Butcher working there)
 
 Use: Butcher workplace
+## Tips
+### Structurestacking
+By placing 2 Structurdoor into the frame of one building you can create multi purpose buildings like a butchery and a kitchen. That allows for interesting designs.
+
+But some structures cannot be mixed.
+ 
+1. 2 Structures of the same type,
+
+2. Kitchen and Smith
+
+3. Any non Building Structure
