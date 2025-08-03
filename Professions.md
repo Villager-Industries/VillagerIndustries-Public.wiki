@@ -5,36 +5,53 @@ All Professiontokens can be brought by the merchant in your Townhall. Just right
 ## Overview
 ### Farmer
 Needed Additional Structures: /
+
 Work: Hoes Dirt into Farmland, Plants Crops, Harvests Crops
+
 Needed Tools: Hoe, Cropseeds
 ### Lumberjack
 Needed Additional Structures: /
+
 Work: Chops down trees, replants saplings (Chops only naturally generated Logs)
+
 Needed Tools: Axe, Saplings
 ### Miner
 Needed Additional Structures: Mineshaft
+
 Work: Digs out a Mineshaft, Fills in Missing Floorblocks, Mines Ores uncovered by the Mineshaft
+
 Needed Tools: Pickaxe, Cobblestone
 ### Druid
 Needed Additional Structures: /
+
 Work: Gives Crops and Saplings a Grothboost, Fills Mineshafts backup with Stone (and sometimes ore)
+
 Needed Tools: /
 ### Blacksmith
 Needed Additional Structures: Smithy
-Work: Crafts Irontools for other Professions, Smelts Ores, Makes Charcoald
+
+Work: Crafts Irontools for other Professions, Smelts Ores, Makes Charcoal
+
 Needed Tools: /
 ### Guard
 Needed Additional Structures: (Guardpost)
+
 Work: Patroles between Guardpost, Attackes Hostile Mobs, Defends other Villagers (even from Players!!)
+
 Needed Tools: Sword
+
 Speciality: Works at Night an Sleeps during the Day
 ### Chef
 Needed Additional Structures: Kitchen
+
 Work: Makes Baked Potatoes, Bread, Golden Apples, Makes Charcoal
+
 Needed Tools: /
 ### Rancher
 Needed Additional Structures: Rancherpen
+
 Work: Breeds Animals, Milks cows, Sheers Sheep, Collect Eggs, Catch Free Animals
+
 Needed Tools: Leash, Sheer, Buckets
 
 ## Tips
