@@ -1,4 +1,4 @@
-# Villager Infustries
+# Villager Industries
 ## Introduction
 Villager Industries is about managing a custom Village. Every Villager can now get a real job and produce Items. But it has also needs like Sleep and Hunger. So then lets get started...
 
