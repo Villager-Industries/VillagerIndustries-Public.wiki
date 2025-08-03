@@ -54,5 +54,12 @@ Work: Breeds Animals, Milks cows, Sheers Sheep, Collect Eggs, Catch Free Animals
 
 Needed Tools: Leash, Sheer, Buckets
 
+### Butcher
+Needed Additional Structures: Rancherpen, Butchery
+
+Work: Takes grown animals (when more than 6 are in one pen) and lead them to the butchery, brings the result to storage
+
+Needed Tools: Leash
+
 ## Tips
 What you get first is your choice but some Professions are dependent on otheres like the Blacksmith on the Miner or the Chef on the Farmer. Keep that in Mind
