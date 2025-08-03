@@ -62,3 +62,9 @@ Needed Blocks: /
 Use: A place to hold Animals like Cows, Sheeps, Pigs, Goats, Chickens
 
 Special: No Building just fences with the special fencegate
+### Butchery
+Type: Village Structures
+
+Needed Blocks: Stonecutter (one per Butcher working there)
+
+Use: Butcher workplace
