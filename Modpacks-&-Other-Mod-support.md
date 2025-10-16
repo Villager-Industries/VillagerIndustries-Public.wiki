@@ -380,4 +380,4 @@ Similar to CookSmelt(Normal)
   "xp": 5.0
 }
 ```
-Same as [CookSmelt(VillagerItems)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cooksmeltvillageritems)
+Same as [CookSmelt(VillagerItems)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cooksmeltvillageritem)
