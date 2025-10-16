@@ -13,7 +13,7 @@ Villager can eat any food which a player can also eat
 Any Monster-Class Entity will automatically target Villager and Guards will attack this entity as well
 ## Difference Addon & Support
 ### Support with help
-Anything else will be able to support with custom recipes more on that in the [Recipe](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#Generalrecipes)
+Anything else will be able to support with custom recipes more on that in the [Recipe](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#General-recipes)
 ### Addon
 An addon will provide support for all added things from another mod like ores or trees. But it will also include other professions or new workstations for existing professions. A good and planed Example would be Mekanism. While you can add Support for a miner to mine osmium and Smelt it and maybe also a blacksmith to craft osmium gear. The Villagers cant do much else with it. So an addon will add a new Profession which could for example use the enrichment chamber or the metallurgic infuser.
 # Modpacks
@@ -127,7 +127,7 @@ Here Recipes have requirments and need two recipes to account for Villager-Items
 
 This recipes is the normal Recipe for a Player to craft Bread (with the adds for XP and food Cost for the Villager). It also has a Prio Intager value which is the factor to decide which recipe is crafted first.
 
-### CookCraft(VillagerItem)
+### CookCraft (VillagerItem)
 ```JSON
 {
   "type": "villager_industries:cook_craft",
@@ -174,7 +174,7 @@ This recipes is the normal Recipe for a Player to craft Bread (with the adds for
 
 The only difference to the is that the Items have now a Component which marks them as Villager Item and that the Prio is smaller then in the Normal one. This is especially important because otherwise its random / not predicatable which recipe (normal / villageritem) will be used and then Villager-Items become normal Items.
 
-### CookSmelt(normal)
+### CookSmelt (normal)
 ```JSON
 {
   "type": "villager_industries:cook_smelt",
@@ -194,7 +194,7 @@ The only difference to the is that the Items have now a Component which marks th
 ```
 This recipe tells the Cook the if mutton is put into the Furnace it will make cooked_mutton. If there is no Recipe to actually cook it in a Furnace the Cook will not put it in the Furnace and instead just craft it like its a crafting recipe.
 
-### CookSmelt(VillagerItem)
+### CookSmelt (VillagerItem)
 ```JSON
 {
   "type": "villager_industries:cook_smelt",
@@ -254,7 +254,7 @@ Again also just Custom Components. But if the Cook puts the Mutton as a Villager
 ```
 Here is an Example of the second option. Its just a custom Vanilla Smelting Recipe with the Components
 
-### SmithSmith(Normal)
+### SmithSmith (Normal)
 ```JSON
 {
   "type": "villager_industries:smith_smith",
@@ -277,9 +277,9 @@ Here is an Example of the second option. Its just a custom Vanilla Smelting Reci
   "xp": 0.5
 }
 ```
-Its just the same as [CookCraft(Normale)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cookcraftnormal) but for Smiths and its made on the Anvil
+Its just the same as [CookCraft(Normale)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cookcraft-normal) but for Smiths and its made on the Anvil
 
-### SmithSmith(Villageritem)
+### SmithSmith (Villageritem)
 ```JSON
 {
   "type": "villager_industries:smith_smith",
@@ -327,7 +327,7 @@ Its just the same as [CookCraft(Normale)](https://github.com/Poseidonianer/Villa
   "xp": 0.5
 }
 ```
-Again Similar to [CookCraft(VillagerItems)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cookcraftvillageritem)
+Again Similar to [CookCraft(VillagerItems)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cookcraft-villageritem)
 
 ### SmithSmelt (Normal)
 ```JSON
@@ -352,7 +352,7 @@ Again Similar to [CookCraft(VillagerItems)](https://github.com/Poseidonianer/Vil
   "xp": 5.0
 }
 ```
-Similar to [CookSmelt(Normal)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cooksmeltnormal)
+Similar to [CookSmelt(Normal)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cooksmelt-normal)
 
 ### SmithSmelt (VillagerItems)
 ```JSON
@@ -380,4 +380,4 @@ Similar to [CookSmelt(Normal)](https://github.com/Poseidonianer/Villager-Industr
   "xp": 5.0
 }
 ```
-Same as [CookSmelt(VillagerItem)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cooksmeltvillageritem)
+Same as [CookSmelt(VillagerItem)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cooksmelt-villageritem)
