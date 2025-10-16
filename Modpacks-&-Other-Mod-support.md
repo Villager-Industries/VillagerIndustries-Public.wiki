@@ -277,7 +277,7 @@ Here is an Example of the second option. Its just a custom Vanilla Smelting Reci
   "xp": 0.5
 }
 ```
-Its just the same as [CookCraft(Normale)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cookcraft-normal) but for Smiths and its made on the Anvil
+Its just the same as [CookCraft(Normal)](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#cookcraft-normal) but for Smiths and its made on the Anvil
 
 ### SmithSmith (Villageritem)
 ```JSON
