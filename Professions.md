@@ -1,6 +1,6 @@
 # Villager Professions
 ## General
-All Professiontokens can be brought by the merchant in your Townhall. Just rightclick a Wandering Villager with one of your choosing and you have a new Villager of the chosen Profession. All Professions need a storage as well as food to function at all. At the start you will have to provide the later yourself. When a profession is chosen an it requires a Tool a Basic Wooden Tool is provied.
+All Professiontokens can be brought by the merchant in your Townhall. Just right-click a Wandering Villager with one of your choosing, and you have a new Villager of the chosen Profession. All Professions need a storage as well as food to function at all. At the start you will have to provide the later yourself. When a profession is chosen, and it requires a Tool a Basic Wooden Tool is provided.
 
 ## Overview
 ### Farmer
@@ -24,7 +24,7 @@ Needed Tools: Pickaxe, Cobblestone
 ### Druid
 Needed Additional Structures: /
 
-Work: Gives Crops and Saplings a Grothboost, Fills Mineshafts backup with Stone (and sometimes ore)
+Work: Gives Crops and Saplings a Growth-boost, Fills Mineshafts backup with Stone (and sometimes ore)
 
 Needed Tools: /
 ### Blacksmith
@@ -36,11 +36,11 @@ Needed Tools: /
 ### Guard
 Needed Additional Structures: (Guardpost)
 
-Work: Patroles between Guardpost, Attackes Hostile Mobs, Defends other Villagers (even from Players!!)
+Work: Patroles between Guardpost, Attacks Hostile Mobs, Defends other Villagers (even from Players!!)
 
 Needed Tools: Sword
 
-Speciality: Works at Night an Sleeps during the Day
+Speciality: Works at Night and Sleeps during the Day
 ### Chef
 Needed Additional Structures: Kitchen
 
@@ -62,4 +62,4 @@ Work: Takes grown animals (when more than 6 are in one pen) and lead them to the
 Needed Tools: Leash
 
 ## Tips
-What you get first is your choice but some Professions are dependent on otheres like the Blacksmith on the Miner or the Chef on the Farmer. Keep that in Mind
+What you get first is your choice but some Professions are dependent on others like the Blacksmith on the Miner or the Chef on the Farmer. Keep that in Mind
