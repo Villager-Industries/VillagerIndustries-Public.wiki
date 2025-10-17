@@ -11,6 +11,8 @@ Villager can use any burnable fuel for their furnaces
 Villager can eat any food which a player can also eat
 ### Entities
 Any Monster-Class Entity will automatically target Villager and Guards will attack this entity as well
+### Druid
+The Druid will increase the Age of a crop if its a cropblock or if it has the Tag sapling an can be bonemealed
 ## Difference Addon & Support
 ### Support with help
 Anything else will be able to support with custom recipes more on that in the [Recipe](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#General-recipes)
@@ -108,6 +110,22 @@ Tells the Lumberjack which Logs should be replaced with which Saplings (The Lumb
 ```
 The Entity has to be an Animal
 
+### DruidRefill (Comming Soon
+```JSON
+{
+  "type": "villager_industries:druid_refill",
+  "food": 0.3,
+  "level": 0,
+  "result": {
+    "count": 1,
+    "id": "minecraft:stone"
+  },
+  "weight": 65,
+  "xp": 0.1
+}
+```
+
+The Result needs to be an Item which is also a Block. Weight determins how often the block is placed. All weights of all recipes will be added up an then you have a chance of weight / allweights to place that block.
 ## Examples of Crafting Recipes
 Here Recipes have requirments and need two recipes to account for Villager-Items
 ### CookCraft (Normal)
