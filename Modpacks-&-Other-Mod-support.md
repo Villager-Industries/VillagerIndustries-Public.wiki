@@ -77,7 +77,7 @@ Allows the Miner to place Cobblestone as ground if the Mineshaft has either Air 
 
 Tells the Miner which Blocks can be expected when Mining in a Mineshaft (not ores). So its possible that a miner lvl 1 could only mine Stone and needs to be lvl 5 to mine granite.
 
-### ReplantTree (Comming Soon)
+### ReplantTree
 ```JSON
 {
   "type": "villager_industries:lumber_sapling",
@@ -98,7 +98,7 @@ Tells the Miner which Blocks can be expected when Mining in a Mineshaft (not ore
 
 Tells the Lumberjack which Logs should be replaced with which Saplings (The Lumber only Mines Logs if it knows which Sapling to place). The Specialty here is that food_destroy and xp_destroy will be the cost & rewards per Log-Block destroyed and food_replant and xp_replant will be given when the sapling is placed
 
-### Butchering (Comming Soon)
+### Butchering
 ```JSON
 {
   "type": "villager_industries:butchering",
@@ -110,7 +110,7 @@ Tells the Lumberjack which Logs should be replaced with which Saplings (The Lumb
 ```
 The Entity has to be an Animal
 
-### DruidRefill (Comming Soon
+### DruidRefill
 ```JSON
 {
   "type": "villager_industries:druid_refill",
