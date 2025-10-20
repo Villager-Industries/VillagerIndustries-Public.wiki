@@ -1,22 +1,10 @@
-# Other mods support
-Depending on what other Mods add and how it is added some things are automatically compatible with Villager Industries
-## What's supported without help
-### Mining
-All Blocks which are listed under the Neoforgetag "ores" will be automatically mined in a Mineshaft
-### Crafting
-If Sticks are needed a Blacksmith will use any Planks under the Neoforgetag "planks" for those sticks
-### Smelting
-Villager can use any burnable fuel for their furnaces
-### Food
-Villager can eat any food which a player can also eat
-### Entities
-Any Monster-Class Entity will automatically target Villager and Guards will attack this entity as well
-### Druid
-The Druid will increase the Age of a crop if it's a cropblock or if it has the Tag sapling and can be bonemealed
-## Difference Addon & Support
-### Support with help
-Anything else will be able to support with custom recipes more on that in the [Recipe](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#General-recipes)
-### Addon
+# Other Mod Support
+Sadly all other Modsupport has to be through [Recipe](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#General-recipes)
+### Excetion
+The guard attacks every monster because every monster wants to attack villagers
+## Support mod / datapack
+A support mod will only change / add recipes so the normal professions can use additions from other mods
+## Addon
 An addon will provide support for all added things from another mod like ores or trees. But it will also include other professions or new workstations for existing professions. A good and planed Example would be Mekanism. While you can add Support for a miner to mine osmium and Smelt it and maybe also a blacksmith to craft osmium gear. The Villagers cant do much else with it. So an addon will add a new Profession which could for example use the enrichment chamber or the metallurgic infuser.
 # Modpacks
 For Modpacks it's often needed to change recipes (and also add support). All Villagerbehaviors are based on these recipes. In the following will be an explanation on what is in each recipe and what it is for.
@@ -49,10 +37,6 @@ Here recipes can just be added without any other conditions and the items will b
     "item": "minecraft:cobblestone"
   },
   "level": 1,
-  "result": {
-    "count": 1,
-    "id": "minecraft:cobblestone"
-  },
   "xp": 0.2
 }
 ```
@@ -67,10 +51,6 @@ Allows the Miner to place Cobblestone as ground if the Mineshaft has either Air 
     "tag": "villager_industries:overworld_base_stone"
   },
   "level": 1,
-  "result": {
-    "count": 1,
-    "id": "minecraft:cobblestone"
-  },
   "xp": 0.1
 }
 ```
@@ -124,8 +104,112 @@ The Entity has to be an Animal
   "xp": 0.1
 }
 ```
-
 The Result needs to be an Item which is also a Block. Weight determines how often the block is placed. All weights of all recipes will be added up, and then you have a chance of weight / all-weights to place that block.
+
+### FarmerTilt
+```JSON
+{
+  "type": "villager_industries:farmer_tilt",
+  "food": 0.3,
+  "ingredient": {
+    "item": "minecraft:dirt"
+  },
+  "level": 0,
+  "xp": 0.4
+}
+```
+The Ingredient needs to be a Block which has a defined action for a hoe
+
+### FarmerHarvestReplant
+```JSON
+{
+  "type": "villager_industries:farmer_harvest_replant",
+  "food_destroy": 0.3,
+  "food_replant": 0.5,
+  "ingredient": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "level": 0,
+  "result": {
+    "count": 1,
+    "id": "minecraft:wheat_seeds"
+  },
+  "xp_destroy": 0.2,
+  "xp_replant": 0.2
+}
+```
+The Ingredient has to be the Block which is broken and the result is the block that will be placed there after new farmland is made
+
+### RancherCatch
+```JSON
+{
+  "type": "villager_industries:rancher_catch",
+  "entity": "minecraft:cow",
+  "food": 0.1,
+  "level": 0,
+  "xp": 0.2
+}
+
+```
+
+Similar to [Butchering](https://github.com/Poseidonianer/Villager-Industries/wiki/Modpacks-&-Other-Mod-support#butchering) but for Catching the animals
+
+### RachnerBreed
+```JSON
+{
+  "type": "villager_industries:rancher_breed",
+  "entity": "minecraft:cow",
+  "food": 0.1,
+  "level": 0,
+  "result": {
+    "tag": "minecraft:cow_food"
+  },
+  "xp": 0.2
+}
+```
+The entity has to be an animal and the result is an Ingredient for the Item which is used to breed an animal of that type
+
+### DruidBoneMeal
+
+```JSON
+{
+  "type": "villager_industries:druid_bone_meal",
+  "food": 0.2,
+  "ingredient": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "level": 0,
+  "xp": 0.5
+}
+```
+Tells the Druid which bonemealable Blocks he should bonemeal
+
+### MineOre
+```JSON
+{
+  "type": "villager_industries:mine_ore",
+  "food": 0.5,
+  "ingredient": {
+    "tag": "minecraft:iron_ores"
+  },
+  "level": 0,
+  "xp": 0.3
+}
+```
+Tells the miner and the mineshaft which blocks qualify as ores
+
+### GuardKill
+```JSON
+{
+  "type": "villager_industries:guard_kill",
+  "food": 0.1,
+  "ingredient": "minecraft:zombie",
+  "kill": 6.0,
+  "xp": 3.0
+}
+```
+Determinds whether a guard should get xp from a mob kill. If nonne is set the guard will still attack but won#t recive xp from it
+
 ## Examples of Crafting Recipes
 Here Recipes have requirements and need two recipes to account for Villager-Items
 ### CookCraft (Normal)
