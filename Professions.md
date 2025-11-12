@@ -38,7 +38,7 @@ Needed Additional Structures: (Guardpost)
 
 Work: Patroles between Guardpost, Attacks Hostile Mobs, Defends other Villagers (even from Players!!)
 
-Needed Tools: Sword
+Needed Tools: Sword or Bow and Arrows
 
 Speciality: Works at Night and Sleeps during the Day
 ### Chef
