@@ -7,6 +7,9 @@ Village Structures are every Structure you can place multiple Times inside a Vil
 Out Of Village Structures are every Structure that can only be placed outside a Village. If you try place them inside a Village they break. The only Structure in this Type is the Townhall
 ### Single Village Structures
 Single Village Structures are Village Structures which can only be placed once per Village. If you try place them a second time they break. The only Structure in this Type is the Storageroom
+
+## How to use a Token
+You can only buy Structure tokens. Which similar to the profession token needs to be applied before you can use them. For that put the door you wanna use in your offhand and take the token in your mainhand. Then just hold rightclick till the token is consumed. The chosen door should now display the type of structure you applied onto it.
 ## Overview
 ### Townhall
 Type: Out Of Village Structures
