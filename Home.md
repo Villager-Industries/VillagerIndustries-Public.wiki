@@ -4,7 +4,9 @@ Villager Industries is about managing a custom Village. Every Villager can now g
 
 ## Getting Started
 ### Townhall
-To start your own Village you first need a Townhall-Door which can be crafted with an emerald block as an ironpicaxe, an ironaxe, an ironsword and an ironshovel. It's a shapeless recipe so just put it in a craftingtable.
+To start your own Village you first need a Townhall-Token which can be crafted with an emerald block as an ironpicaxe, an ironaxe, an ironsword and an ironshovel. It's a shapeless recipe so just put it in a craftingtable.
+### Creating a Townhall-Door
+Now put the token in your main hand and put the door you wanna use in your offhand. Then just rightclick till the token is used. The door should now also display Townhall
 ### Creating a Village
 With the Townhall-Door in hand you can build your Townhall. It can be any Shape and any (solid) Block. When you are done you have to place the Door down. If the Structure is marked as valid, the bounds will become visible in the form of particles. Doesn't work? Check if you have any holes like an open Window or maybe you Townhall is bigger than 50x50x50?
 ### Basic Setup
