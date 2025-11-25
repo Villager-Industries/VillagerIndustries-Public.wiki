@@ -6,7 +6,7 @@ All Professiontokens can be brought by the merchant in your Townhall. Just right
 ### Farmer
 Needed Additional Structures: /
 
-Work: Hoes Dirt into Farmland, Plants Crops, Harvests Crops
+Work: Hoes Dirt into Farmland, Plants Crops, Harvests Crops (Only Replants crops planted by the player)
 
 Needed Tools: Hoe, Cropseeds
 ### Lumberjack
@@ -36,7 +36,7 @@ Needed Tools: /
 ### Guard
 Needed Additional Structures: (Guardpost)
 
-Work: Patroles between Guardpost, Attacks Hostile Mobs, Defends other Villagers (even from Players!!)
+Work: Patrols between Guardpost, Attacks Hostile Mobs, Defends other Villagers (even from Players!!)
 
 Needed Tools: Sword or Bow and Arrows
 
