@@ -15,5 +15,8 @@ Your Townhall works? Perfect. Now you have to place the 2. most important [Struc
 Tokens are the opposite to your Structures. They give the Villagers their [profession](https://github.com/Poseidonianer/Villager-Industries/wiki/Professions). By now some wandering Villagers should have found their way to you. (if not walk around a bit maybe they are stuck) You can buy the Token corresponding to the Profession you want. Then when the Wandering Villagers are at your Townhall just rightclick them with the token. Congratulations, you made your first working Villager.
 
 The first profesion you should make is a Farmer, Farmers look around them in a 20 block radius for farmland and if they find them they will tend to it
-<span style="color:red;">**This text is bold and red.**</span>
+
+```diff
+- **This line of text is bold and red.**’’’
+
 
