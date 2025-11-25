@@ -16,7 +16,5 @@ Tokens are the opposite to your Structures. They give the Villagers their [profe
 
 The first profesion you should make is a Farmer, Farmers look around them in a 20 block radius for farmland and if they find them they will tend to it
 
-```diff
-- **This line of text is bold and red.**’’’
-
+**NOTE: Farmers will only tend to seeds planted by the player, in other words if you Plant a seed they won’t do anything until it grows, Then they will hoe and replant it **
 
