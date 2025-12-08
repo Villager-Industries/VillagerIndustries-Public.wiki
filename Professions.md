@@ -304,7 +304,7 @@ Tools needed:
 * Paper
 * Leather
 
-## Other Villager Types
+## Miscellaneous Villagers
 These types of villagers aren't professions and can't be assigned to a villager via tokens, but still serve a purpose.
 
 ### Child (WIP)
