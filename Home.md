@@ -1,19 +1,36 @@
 # Introduction
 In Villager Industries, you build and manage a custom village, where the villagers will work and interact with each other. You will need to manage the village's food and happiness needs, and sell villager-made items to get emeralds to grow your village.
 
-### The Town Hall
+## The Town Hall
 To start your village, you will need a Town Hall Token. You will need an emerald block, an iron pickaxe, an iron axe, an iron sword, and an iron shovel. Put all those together in a crafting table, and you will get a town hall token. It's recommended that you find a mountain biome for the resources, as you can get plenty of iron and emeralds in one place there. However, finding a village and going mining also works.
 
 <img width="619" height="573" alt="The town hall crafting recipe" src="https://github.com/user-attachments/assets/62b7b4e1-4860-4b50-b586-5f0f2d7b43a8" />
 
-### Creating the Town Hall
-Now that you have your town hall token, you will need to build the town hall itself. It can be any shape or material you want, as long as it is smaller than 50x50x50 and is fully enclosed (see [Structures](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) for more detailed info). Once you have built your town hall, put your town hall token in your main hand and any door in your offhand. Then, right click until the town hall token disappears. Then, place the door in the opening. **Make sure the door opens towards the inside of the town hall, or it will not work!** If you have done everything correctly, green particles should appear around the town hall every few seconds.
+_The town hall crafting recipe._
 
-### Basic Setup
-Your Townhall works? Perfect. Now you have to place the 2. most important [Structure](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) in your Village: a Storageroom. A Merchant should spawn in your Townhall selling you the needed Structures and Tokens. Buy a Storage-Door and build the Structure. You then can place Storage units like Chest in it. (Customchests from other mods should / could also work if not contact the author). You can place any other Structure like your Storage (except the Mineshaft and Guardpost) inside your Village.
-### Tokens
-Tokens are the opposite to your Structures. They give the Villagers their [profession](https://github.com/Poseidonianer/Villager-Industries/wiki/Professions). By now some wandering Villagers should have found their way to you. (if not walk around a bit maybe they are stuck) You can buy the Token corresponding to the Profession you want. Then when the Wandering Villagers are at your Townhall just rightclick them with the token. Congratulations, you made your first working Villager.
+Now that you have your town hall token, you will need to build the town hall itself. It can be any shape or material you want, as long as it is smaller than 50x50x50 and is fully enclosed (see [Structures](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) for more detailed info). Once you have built your town hall, put your town hall token in your main hand and any door in your offhand. Then, right click until the town hall token disappears. A door will appear in an empty slot; place it in the opening. _**Make sure the door opens towards the inside of the town hall, or it will not work!**_ If you have done everything correctly, green particles should appear around the town hall every few seconds, and a trader will spawn inside selling all the profession and structure tokens you will need to grow your village.
 
-The first profesion you should make is a Farmer, Farmers look around them in a 20 block radius for farmland and if they find them they will tend to it
- 
-**NOTE: Farmers will only tend to seeds planted by the player, in other words if you Plant a seed they won’t do anything until it grows, Then they will hoe and replant it**
+<img width="700" height="700" alt="2025-12-07_22 04 33" src="https://github.com/user-attachments/assets/e6e33d48-fe4e-4bd5-bceb-f56479871eaa" />
+
+_A fully functional town hall._
+
+## Basic Setup
+Next, you will need to place the most important [structure](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) of your village: the storage room. Interact with the trader inside the town hall, and purchase the storage room token. Gather more emeralds if you don't have enough. Follow the same steps as the town hall, creating the door and the building. Then, place chests inside for your villagers to use. It's recommended to also place a crafting table inside, in case your villagers ever need to craft makeshift wooden tools.
+
+<img width="600" height="600" alt="2025-12-07_22 28 29" src="https://github.com/user-attachments/assets/e7ca2df9-3954-4163-8f81-eef53c8e0cf6" />
+<img width="1001" height="1001" alt="2025-12-07_22 29 55" src="https://github.com/user-attachments/assets/e271c157-fb6a-47f6-8ca4-863e8e639382" />
+
+_A fully functional storage room, including an interior photo._
+
+Once you have your storage set up, you will need some workers. By now, some nomads will have arrived, and will be waiting near the town hall. Buy a [farmer](https://github.com/Poseidonianer/Villager-Industries/wiki/Professions#farmer) token from the trader, and right click the nomad with it. The nomad is now part of your village, and a farmer.
+Clear a patch of land nearby, turn it all into farmland, and plant any crop. (Note: melons, pumpkins, sugarcane and cocoa beans are currently unsupported). Then, craft another hoe and place it in storage or in the farmer's inventory (accessible by right clicking them). Now, once the crops are fully grown, the farmer will harvest them, hoe the soil if it's damaged, and replant the seeds. The farmer will take the harvested crops to storage. You now have food production!
+
+<img width="1080" height="1080" alt="2025-12-07_22 34 32" src="https://github.com/user-attachments/assets/ed063015-173a-4363-b397-91aee8fece6a" />
+
+_Functional farmland and a farmer waiting to harvest._
+
+Next, it is recommended to get a lumberjack to start earning emeralds, as your food production will likely be counteracted by your villagers' hunger. Follow the same process as with the farmer, buying the token from the trader and right-clicking a nomad with it. Then, place an axe in storage or in his inventory, and he will automatically find a tree and chop it down. He'll replant the sapling and bring the logs to storage.
+Every day, a wandering merchant will visit the village. Once you have enough logs, you can sell them to the merchant for some emeralds. Now you don't have to mine them yourself! When you have enough emeralds, you can buy more structure and profession tokens to grow your village.
+
+## The Next Steps
+What you do next is up to you. You should probably invest in a [chef](https://github.com/Poseidonianer/Villager-Industries/wiki/Professions#chef) or a [bedroom](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures#bedroom) next. Some crops (like wheat) are inedible raw, while others (like potatoes) will decrease villager happiness if they eat them uncooked, so a chef is a necessity. Meanwhile, villagers will be very unhappy if they cannot sleep, and may also get attacked by mobs during the night, so investing in a bedroom can be very useful. Again, though, it's up to you! Establish production chains, grow your population, and have fun!
