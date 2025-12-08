@@ -1,44 +1,46 @@
-# Villager Professions
-
-## Overview
+# Overview
 
 Villagers are assigned professions through tokens that can be bought from the merchant in your town hall. Once you've bought one, right-click a villager (preferably a nomad) with it in your hand, and they will turn into that profession. All professions need storage to function, and many also require specific tools (detailed below) to do their jobs. When your village is first starting out, you will have to provide the latter yourself. As you get more and more jobs, though, you can establish production chains for your villagers to produce food and tools without any extra input needed from the player.
 
 It is heavily recommended that you start with the lower-level jobs (farmers, lumberjacks, miners) first before moving on to more advanced ones, so that your village can sustain itself. You don't want to spend all your time mining for your blacksmith, you should be spending it building your village. There's no restrictions on what jobs you get first, though.
 
-## Profession Info
+# Profession Info
+Descriptions, mechanics, and interactions of all the jobs can be found below.
+
+## Laborer jobs
+This category of jobs provides the base resources for all other jobs to use. Many other jobs cannot function without them, and they are the backbone of your village.
 
 ### Farmer
 Farmers are the backbone of your village's food production, and your villagers will likely starve without them. They will automatically harvest crops, re-till damaged soil, then replant the seeds they gathered for the next harvest.
 
 Tasks:
-* Re-tills dirt into farmland
-* Harvests fully-grown crops (Currently they can only harvest basic crops. In the future, however, they will be able to harvest sugarcane, melons, pumpkins, cocoa beans, and possibly some modded crops.)
-* Plants seeds (Note: Villagers will only replant pre-existing crops, and will not plant seeds on empty farmland!)
+* Re-till dirt into farmland
+* Harvest fully-grown crops (Currently they can only harvest basic crops. In the future, however, they will be able to harvest sugarcane, melons, pumpkins, cocoa beans, and possibly some modded crops.)
+* Plant seeds (Note: Villagers will only replant pre-existing crops, and will not plant seeds on empty farmland!)
 
 Provides for:
 * Chef (Provides raw food for the chef to cook)
 * Rancher (Provides food for breeding livestock)
 * Librarian (Not implemented yet, but in the future they will harvest sugarcane that the librarian can turn into paper and then books)
 
-Additional structures needed: None (crops)
+Structures needed: None (just farmland)
 
 Tools needed:
 * Hoe
 * Seeds (they will get more than enough seeds by harvesting, though, so you won't have to provide any yourself except for the initial planting)
 
 ### Lumberjack
-Lumberjacks are another essential job. Every job that requires tools relies on them, as without wood they cannot make the handles for the tools. They are also essential for earning emeralds early-game, with their logs fetching a good price with the wandering merchant.
+Lumberjacks are another essential job. A lot of jobs rely on them, as without wood they cannot make sticks for their tools. They are also essential for earning emeralds early-game, with their logs fetching a good price with the wandering merchant.
 
 Tasks:
-* Chops down trees (only naturally-generating ones)
-* Replants saplings
+* Chop down trees (only naturally-generating ones)
+* Replant saplings
 
 Provides for: 
 * Blacksmith (provides wood for sticks for making tools, and the logs can be made into charcoal to fuel the smelting of ores)
 * Chef (logs can be used as a rudimentary fuel source for cooking food)
 
-Additional structures needed: None (trees)
+Structures needed: None (trees)
 
 Tools needed:
 * Axe
@@ -56,28 +58,16 @@ Provides for:
 * Blacksmith (provides ores to craft into tools and armor)
 * Chef (provides coal to cook food)
 
-Additional structures needed: Mineshaft
+Structures needed:
+* Mineshaft
 
 Tools needed:
 * Pickaxe
 * Cobblestone (Like the farmer and lumberjack, they will get more than enough from digging the tunnel.)
 
-### Druid
-Druids are a non-essential job that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will speed up the growth of crops and trees, allowing for earlier harvests, as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
+## Artisan Jobs
 
-Tasks:
-* Speeds up the growth of crops
-* Speeds up the growth of saplings
-* Replenishes mineshafts with stone and ores to mine
-
-Provides for:
-* Farmer (speeds up crop growth, allowing for earlier harvests)
-* Lumberjack (speeds up tree growth, allowing for them to cut them down earlier)
-* Miner (replaces mined-out space with stone and ores)
-
-Additional structures needed: One or more of: Mineshaft, crops, trees
-
-Tools needed: None
+These jobs take the base resources and turn them into finished products for the village to use, such as tools or food.
 
 ### Blacksmith
 Blacksmiths are useful villagers that craft tools for most other professions. While they aren't essential for your village's survival (as you can technically craft all their tools yourself) they are needed for a self-sustaining village.
@@ -95,53 +85,33 @@ Provides for:
 * Chef (produces charcoal)
 * Guard (produces swords, shields, and armor)
 
-Additional structures needed: Smithy
+Structures needed:
+* Smithy
 
 Tools needed:
 * Ores
 * Wood/sticks
 * Fuel
 
-### Sword Guard
-The base guard type. If your village does not have a wall surrounding it, guards are essential for keeping your villagers out of harm's way. They will kill any entity that harms a villager, even players!
-
-Tasks:
-* Attacks hostile mobs
-* Attacks entities that harm villagers (including players)
-* Patrols between guard posts
-* Practice attacks on armor stands at the Training Ground
-
-Provides for: All villagers (protects all of them from harm)
-
-Additional structures needed: None. Optionally: Training ground, guard post
-
-Tools needed:
-* Sword
-* Optionally, shield
-
-### Archer Guard
-A guard with a bow to attack at range. In many cases, they are a lot more useful than swordsmen, as they can start damaging mobs a lot earlier while staying out of harm's way themselves.
-
-Tasks:
-* Shoot hostile mobs
-* Shoot entities that harm villagers, including players
-* Patrol between guard posts
-* Practice shooting target blocks at the shooting range
+Special mechanics:
+* Blacksmith-made tools will have higher durability than player-made ones
 
 ### Chef
 Chefs are essential if you don't want unhappy or starving villagers. Chefs cook raw crops and meat into real food, making it replenish much more hunger and increase happiness instead of reducing it.
 
 Tasks:
-* Cook food
+* Cook and craft food
 
-Additional structures needed: Kitchen
-Tools needed: Raw food
+Structures needed: 
+* Kitchen
+Tools needed:
+* Any raw food
 
 ### Rancher
 Ranchers are responsible for breeding animals and collecting their various products. They also catch wild animals and put them into pens.
 
 Tasks:
-* Collect wild or escaped animals and leash  them into pens
+* Collect wild or escaped animals and leash them into pens
 * Breed animals
 * Collect eggs
 * Shear sheep
@@ -151,9 +121,10 @@ Provides for:
 * Chef (eggs and milk can be used to make certain foods)
 * Butcher (breeds animals to be killed)
 
-Additional structures needed: Animal pen
+Structures needed: Animal pen
 Tools needed:
 * Lead
+* Wheat/potatoes/seeds, depending on the animals in the pen
 * Optionally, shears
 * Optionally, buckets
 
@@ -161,12 +132,83 @@ Tools needed:
 Butchers kill animals and collect their meat. This is great for adding variety to your villagers' diets, which will keep them happier.
 
 Tasks:
-* Take a grown animal from a pen that has more than 6 animals, lead it to the butcher  shop, and kill it
+* Take a grown animal from a pen that has more than 6 animals, lead it to the butcher shop, and kill it
 
 Provides for:
 * Chef (gives meat to cook)
+* Librarian (provides leather to make books)
 
-Additional structures needed: Butchery
+Structures needed: Butchery
+
 Tools needed: 
 * Lead
 * Fully-grown animals
+
+### Supporter Jobs
+Villagers in these professions are not essential to your village's production chains. Instead, they augment them in some way, such as by speeding up the production of resources or by protecting your villagers from harm.
+
+### Druid
+Druids are a non-essential job that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will speed up the growth of crops and trees, allowing for earlier harvests, as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
+
+Tasks:
+* Speed up the growth of crops
+* Speed up the growth of saplings
+* Replenish mineshafts with stone and ores to mine
+
+Provides for:
+* Farmer (speeds up crop growth, allowing for earlier harvests)
+* Lumberjack (speeds up tree growth, allowing for them to cut them down earlier)
+* Miner (replaces mined-out space with stone and ores)
+
+Structures needed: 
+* Mineshaft
+* Crops
+* Trees
+
+Tools needed: None
+
+### Sword Guard
+The base guard type. If your village does not have a wall surrounding it, guards are essential for keeping your villagers out of harm's way. They will kill any entity that harms a villager, even players!
+
+Tasks:
+* Attack hostile mobs
+* Attack entities that harm villagers (including players)
+* Patrol between guard posts
+* Practice attacks on armor stands at the Training Ground
+
+Provides for: All villagers (protects all of them from harm)
+
+Structures needed:
+* Optionally: Training ground
+* Optionally: Guard post
+
+Tools needed:
+* Sword
+* Optionally, shield
+* Optionally, armor
+
+### Archer Guard
+A guard with a bow to attack at range. They function the same way as regular guards. In many cases, however, they are a lot more useful than them, as they can start damaging mobs a lot earlier while staying out of harm's way themselves.
+
+Tasks:
+* Shoot hostile mobs
+* Shoot entities that harm villagers, including players
+* Patrol between guard posts
+* Practice shooting target blocks at the archery range
+
+Structures needed:
+* Optionally, Archery Range
+* Optionally, Guard post
+
+Tools needed:
+* Bow
+* Arrows
+* Optionally, armor
+
+### Cleric
+
+### Teacher (WIP)
+
+### Enchanter (WIP)
+
+### Librarian (WIP)
