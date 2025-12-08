@@ -7,6 +7,8 @@ It is heavily recommended that you start with the lower-level jobs (farmers, lum
 # Profession Info
 Descriptions, mechanics, and interactions of all the jobs can be found below.
 
+Due to the mod's early state, some professions have a "(WIP)" tag. This means they have not been implemented in the game yet, and will be added in future updates!
+
 ## Laborer jobs
 This category of jobs provides the base resources for all other jobs to use. Many other jobs cannot function without them, and they are the backbone of your village.
 
@@ -213,7 +215,25 @@ Tools needed: None
 
 ### Enchanter (WIP)
 
+
 ### Librarian (WIP)
+Librarians fill a few niche roles in your village. They will craft paper and books, which are then used by the teacher and enchanter. They will help villagers visiting the library find a good book to read, giving a higher happiness and intelligence bonus than usual. Occasionally, they may even find a lost enchanted book hidden among the shelves. These books are from failed experiments, and contain custom enchantments that are similar to existing ones but have a unique upside and downside. The Enchanter can apply these books to gear as normal.
+
+Tasks:
+* Craft paper
+* Craft books
+* Help villager find book
+* Search for enchanted book
+
+Provides for:
+* Teacher (books and paper for teaching)
+* Enchanter (enchanted books to apply to gear)
+
+Structures needed:
+* Library
+Tools needed:
+* Paper
+* Leather
 
 ## Other Villager Types
 These types of villagers aren't professions and can't be assigned to a villager via tokens, but still serve a purpose.
@@ -221,8 +241,11 @@ These types of villagers aren't professions and can't be assigned to a villager 
 ### Child (WIP)
 A child who was born in your village. Hopefully, they are going to school and gaining intelligence, so that they can be useful to the village once they reach adulthood.
 
+### Nitwit (WIP)
+Can only be obtained when a Child grows up. These villagers are waiting to be assigned a job, and will not produce anything. When they are assigned a job, their starting skill in that job will be equal to half of their Intelligence value, meaning it's very useful to educate your children!
+
 ### Walker
-A wandering villager with no home, visiting the village and wanting to join. Maybe they were exiled from another village, or it was destroyed. You can recruit them by right clicking them with a profession token.
+A wandering villager with no home, visiting your village and wanting to join. Maybe they were exiled from another village, or it was destroyed. You can recruit them by right clicking them with a profession token.
 
 ### Wandering Merchant
 Necessary to grow your village, as they are your main source of emeralds. They will come every day with randomized trades based on what professions your villagers have.
