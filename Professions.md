@@ -59,6 +59,7 @@ Tasks:
 Provides for:
 * Blacksmith (provides ores to craft into tools and armor)
 * Chef (provides coal to cook food)
+* Enchanter (provides lapis lazuli to enchant with)
 
 Structures needed:
 * Mineshaft
@@ -255,7 +256,25 @@ Tools needed:
 * Paper
 
 ### Enchanter (WIP)
-Enchanters can improve the efficiency of all tool-using villagers. They will take basic gear and apply a random enchantment to it. They may also apply enchanted books to gear if they are placed inside the village storage.
+Enchanters can improve the efficiency of all tool-using villagers. They will take basic gear and apply a random enchantment to it, using some lapis lazuli in the process. They may also apply enchanted books to gear if they are placed inside the village storage.
+
+Tasks:
+* Enchant item (higher level enchantments will be achieved more often if the enchanter has a higher skill level)
+* Apply enchanted book to item (will determine the best enchantment and apply the book to the corresponding tool)
+
+Provides for:
+* Guards (enchants swords and armor)
+* Farmer (enchants hoe with efficiency or fortune)
+* Lumberjack (enchants axe with efficiency)
+* Miner (enchants pickaxe with efficiency or fortune)
+
+Structures needed:
+* Library
+
+Tools needed:
+* Any tool/armor
+* Lapis Lazuli
+* Optionally, enchanted books
 
 ### Librarian (WIP)
 Librarians fill a few niche roles in your village. They will craft paper and books, which are then used by the teacher and enchanter. They will help villagers visiting the library find a good book to read, giving a higher happiness and intelligence bonus than usual. Occasionally, they may even find a lost enchanted book hidden among the shelves. These books are from failed experiments, and contain custom enchantments that are similar to existing ones but have a unique upside and downside. The Enchanter can apply these books to gear as normal.
