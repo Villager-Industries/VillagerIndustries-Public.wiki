@@ -236,9 +236,26 @@ Structures needed:
 Tools needed: None
 
 ### Teacher (WIP)
+Teachers are best used in developed villages. They will use paper, books, and words to gradually increase the intelligence of the village children throughout their day. They may even take the children on a field trip to watch the adult villagers do their jobs, giving them early experience.
+
+Tasks:
+* Answer child's question
+* Teach children from textbook
+* Have children do task on paper
+* Lead children on field trip
+
+Provides for:
+* Child (increases intelligence)
+
+Structures needed:
+* School
+
+Tools needed:
+* Book
+* Paper
 
 ### Enchanter (WIP)
-
+Enchanters can improve the efficiency of all tool-using villagers. They will take basic gear and apply a random enchantment to it. They may also apply enchanted books to gear if they are placed inside the village storage.
 
 ### Librarian (WIP)
 Librarians fill a few niche roles in your village. They will craft paper and books, which are then used by the teacher and enchanter. They will help villagers visiting the library find a good book to read, giving a higher happiness and intelligence bonus than usual. Occasionally, they may even find a lost enchanted book hidden among the shelves. These books are from failed experiments, and contain custom enchantments that are similar to existing ones but have a unique upside and downside. The Enchanter can apply these books to gear as normal.
