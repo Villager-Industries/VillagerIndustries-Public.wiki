@@ -215,6 +215,15 @@ Special mechanics:
 * Nocturnal (Their schedule is inverted, meaning they will wake up at night and sleep during the day)
 
 ### Bard
+Bards are great at keeping your villagers happy. They play great songs throughout the village, which villagers like listening to. They also serve drinks and play music in the tavern.
+
+Tasks:
+* Play music in village
+* Play music in tavern (they will play next to a Note Block, if one is present)
+* Serve drinks in tavern
+
+Structures needed:
+* Optionally, Tavern
 
 ### Druid
 Druids are non-essential villagers that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will use their nature magic to speed up the growth of crops and trees (allowing for earlier harvests) as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
