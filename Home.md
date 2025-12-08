@@ -1,14 +1,14 @@
-# Villager Industries
-## Introduction
-Villager Industries is about managing a custom Village. Every Villager can now get a real job and produce Items. But it has also needs like Sleep and Hunger. So then lets get started...
+# Introduction
+In Villager Industries, you build and manage a custom village, where the villagers will work and interact with each other. You will need to manage the village's food and happiness needs, and sell villager-made items to get emeralds to grow your village.
 
-## Getting Started
-### Townhall
-To start your own Village you first need a Townhall-Token which can be crafted with an emerald block as an ironpicaxe, an ironaxe, an ironsword and an ironshovel. It's a shapeless recipe so just put it in a craftingtable.
-### Creating a Townhall-Door
-Now put the token in your main hand and put the door you wanna use in your offhand. Then just rightclick till the token is used. The door should now also display Townhall
-### Creating a Village
-With the Townhall-Door in hand you can build your Townhall. It can be any Shape and any (solid) Block. When you are done you have to place the Door down. If the Structure is marked as valid, the bounds will become visible in the form of particles. Doesn't work? Check if you have any holes like an open Window or maybe you Townhall is bigger than 50x50x50?
+### The Town Hall
+To start your village, you will need a Town Hall Token. You will need an emerald block, an iron pickaxe, an iron axe, an iron sword, and an iron shovel. Put all those together in a crafting table, and you will get a town hall token. It's recommended that you find a mountain biome for the resources, as you can get plenty of iron and emeralds in one place there. However, finding a village and going mining also works.
+
+<img width="619" height="573" alt="The town hall crafting recipe" src="https://github.com/user-attachments/assets/62b7b4e1-4860-4b50-b586-5f0f2d7b43a8" />
+
+### Creating the Town Hall
+Now that you have your town hall token, you will need to build the town hall itself. It can be any shape or material you want, as long as it is smaller than 50x50x50 and is fully enclosed (see [Structures](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) for more detailed info). Once you have built your town hall, put your town hall token in your main hand and any door in your offhand. Then, right click until the town hall token disappears. Then, place the door in the opening. **Make sure the door opens towards the inside of the town hall, or it will not work!** If you have done everything correctly, green particles should appear around the town hall every few seconds.
+
 ### Basic Setup
 Your Townhall works? Perfect. Now you have to place the 2. most important [Structure](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) in your Village: a Storageroom. A Merchant should spawn in your Townhall selling you the needed Structures and Tokens. Buy a Storage-Door and build the Structure. You then can place Storage units like Chest in it. (Customchests from other mods should / could also work if not contact the author). You can place any other Structure like your Storage (except the Mineshaft and Guardpost) inside your Village.
 ### Tokens
