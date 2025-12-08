@@ -148,8 +148,8 @@ Tools needed:
 * Lead
 * Fully-grown animals
 
-### Supporter Jobs
-Villagers in these professions are not essential to your village's production chains. Instead, they augment them in some way, such as by speeding up the production of resources or by protecting your villagers from harm.
+## Supporter Jobs
+Villagers in these professions are not essential to your village's production chains. Instead, they augment them in some way, such as by speeding up production or by protecting your villagers from harm.
 
 ### Sword Guard
 The base guard type. If your village does not have a wall surrounding it, guards are essential for keeping your villagers out of harm's way. They will kill any entity that harms a villager, even players!
