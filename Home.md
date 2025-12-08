@@ -18,7 +18,7 @@ _A fully functional town hall._
 Next, you will need to place the most important [structure](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) of your village: the storage room. Interact with the trader inside the town hall, and purchase the storage room token. Gather more emeralds if you don't have enough. Follow the same steps as the town hall, creating the door and the building. Then, place chests inside for your villagers to use. It's recommended to also place a crafting table inside, in case your villagers ever need to craft makeshift wooden tools.
 
 <img width="600" height="600" alt="2025-12-07_22 28 29" src="https://github.com/user-attachments/assets/e7ca2df9-3954-4163-8f81-eef53c8e0cf6" />
-<img width="1001" height="1001" alt="2025-12-07_22 29 55" src="https://github.com/user-attachments/assets/e271c157-fb6a-47f6-8ca4-863e8e639382" />
+<img width="600" height="600" alt="2025-12-07_22 29 55" src="https://github.com/user-attachments/assets/e271c157-fb6a-47f6-8ca4-863e8e639382" />
 
 _A fully functional storage room, including an interior photo._
 
