@@ -140,7 +140,8 @@ Provides for:
 * Chef (gives meat to cook)
 * Librarian (provides leather to make books)
 
-Structures needed: Butchery
+Structures needed:
+* Butchery
 
 Tools needed: 
 * Lead
@@ -169,6 +170,9 @@ Tools needed:
 * Optionally, shield
 * Optionally, armor
 
+Special mechanics:
+* Nocturnal (Their schedule is inverted, meaning they will wake up at night and sleep during the day)
+
 ### Archer Guard
 A guard with a bow to attack at range. They function the same way as regular guards. In many cases, however, they are a lot more useful than them, as they can start damaging mobs a lot earlier while staying out of harm's way themselves.
 
@@ -177,6 +181,8 @@ Tasks:
 * Shoot entities that harm villagers, including players
 * Patrol between guard posts
 * Practice shooting target blocks at the archery range
+
+Provides for: All villagers (protects them all from harm)
 
 Structures needed:
 * Optionally, Archery Range
@@ -187,12 +193,30 @@ Tools needed:
 * Arrows
 * Optionally, armor
 
+Special mechanics:
+* Nocturnal (Their schedule is inverted, meaning they will wake up at night and sleep during the day)
+
 ### Cleric
+Clerics are highly useful in combat, using their magic to rapidly heal any villager that has taken damage. However, they may also Bless regular villagers. This temporarily increases their speed, happiness, and job skill, lasting for 5 minutes. Specifically, the job skill increase is equivalent the Cleric's job level, making them very useful at increasing villager productivity.
+
+Tasks:
+* Heal injured villager
+* Bless villager
+
+Provides for:
+All villagers, but especially guards (Healing and Blessing)
+
+Structures needed: None
+
+Tools needed: None
+
+Special mechanics:
+* Nocturnal (Their schedule is inverted, meaning they will wake up at night and sleep during the day)
 
 ### Bard
 
 ### Druid
-Druids are a non-essential job that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will speed up the growth of crops and trees, allowing for earlier harvests, as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
+Druids are non-essential villagers that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will use their nature magic to speed up the growth of crops and trees (allowing for earlier harvests) as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
 
 Tasks:
 * Speed up the growth of crops
