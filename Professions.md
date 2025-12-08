@@ -147,26 +147,6 @@ Tools needed:
 ### Supporter Jobs
 Villagers in these professions are not essential to your village's production chains. Instead, they augment them in some way, such as by speeding up the production of resources or by protecting your villagers from harm.
 
-### Druid
-Druids are a non-essential job that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will speed up the growth of crops and trees, allowing for earlier harvests, as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
-
-Tasks:
-* Speed up the growth of crops
-* Speed up the growth of saplings
-* Replenish mineshafts with stone and ores to mine
-
-Provides for:
-* Farmer (speeds up crop growth, allowing for earlier harvests)
-* Lumberjack (speeds up tree growth, allowing for them to cut them down earlier)
-* Miner (replaces mined-out space with stone and ores)
-
-Structures needed: 
-* Mineshaft
-* Crops
-* Trees
-
-Tools needed: None
-
 ### Sword Guard
 The base guard type. If your village does not have a wall surrounding it, guards are essential for keeping your villagers out of harm's way. They will kill any entity that harms a villager, even players!
 
@@ -207,8 +187,45 @@ Tools needed:
 
 ### Cleric
 
+### Bard
+
+### Druid
+Druids are a non-essential job that will increase the productivity of your lower-level jobs (farmers, lumberjacks, and miners). They will speed up the growth of crops and trees, allowing for earlier harvests, as well as replace the stone and ores inside mineshafts (so you don't have to constantly make new ones)
+
+Tasks:
+* Speed up the growth of crops
+* Speed up the growth of saplings
+* Replenish mineshafts with stone and ores to mine
+
+Provides for:
+* Farmer (speeds up crop growth, allowing for earlier harvests)
+* Lumberjack (speeds up tree growth, allowing for them to cut them down earlier)
+* Miner (replaces mined-out space with stone and ores)
+
+Structures needed: 
+* Mineshaft
+* Crops
+* Trees
+
+Tools needed: None
+
 ### Teacher (WIP)
 
 ### Enchanter (WIP)
 
 ### Librarian (WIP)
+
+## Other Villager Types
+These types of villagers aren't professions and can't be assigned to a villager via tokens, but still serve a purpose.
+
+### Child (WIP)
+A child who was born in your village. Hopefully, they are going to school and gaining intelligence, so that they can be useful to the village once they reach adulthood.
+
+### Walker
+A wandering villager with no home, visiting the village and wanting to join. Maybe they were exiled from another village, or it was destroyed. You can recruit them by right clicking them with a profession token.
+
+### Wandering Merchant
+Necessary to grow your village, as they are your main source of emeralds. They will come every day with randomized trades based on what professions your villagers have.
+
+### Village Trader
+Necessary to buy all profession and structure tokens. They will just hang out in the town hall, waiting for you to trade with them.
