@@ -1,0 +1,1 @@
+WIP page. Will contain info about village mechanics like happiness and hunger
