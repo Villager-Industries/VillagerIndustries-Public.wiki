@@ -1,5 +1,5 @@
 # Overview
-Structures form the base of your village, and without them, no professions can perform their work. You can even place two structure doors into one building to create a structure that serves both of their functions (such as a kitchen and a butchery in the same room)
+Structures form the base of your village, and without them, no [professions](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions) can perform their work. They can be made out of any material and any shape, provided they follow the rules below. You can even place two structure doors into one building to create a structure that serves both of their functions (such as a kitchen and a butchery in the same room)
 
 # Structure rules
 All structures share a set of a few rules. If they are not followed, the structure will not function at all.
@@ -12,65 +12,136 @@ All structures share a set of a few rules. If they are not followed, the structu
 * The Kitchen and Smith cannot be combined into one building.
 
 # How to use a Token
+First, buy the structure token you want from the village trader inside your town hall.
 
+<img width="600" height="600" alt="2025-12-08_16 11 00" src="https://github.com/user-attachments/assets/c6fda4c3-0df4-45fb-be2c-1922f34c89b5" />
 
-### Townhall
+Then, hold the token in your main hand and hold a regular door in your offhand. The door can be any type, and the structure door will take its appearance. Then, hold right click (or whatever your Use Item key is bound to) until the token and door disappear. The door will reappear in an empty slot, and you can then place it down in the opening into your structure. Make sure your structure follows the rules detailed above, though!
 
-Needed Blocks: / 
+## Town Hall
 
-Use: Base of Village
-### Storage
-Type: Single Village Structures
+The center of your village and the home of the [village trader.](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader)
 
-Needed Blocks: Chests
+Related blocks: 
+* None
 
-Use: Storage for all Items
-### Bedroom
-Type: Village Structures
+Related Jobs:
+* [Village Trader](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader)
 
-Needed Blocks: Bed (one per Villager sleeping there)
+## Storage
 
-Use: Sleeping room
-### Smithy
-Type: Village Structures
+The second most important structure in your village: the communal storage. Villagers will come here to store all the products of their work here, as well as take whatever food and equipment they need.
 
-Needed Blocks: Anvil, Furnace (one per Blacksmith working there) 
+Related Blocks: 
+* Chest
+* Crafting table
 
-Use: Blacksmith workplace
-### Kitchen
-Type: Village Structures
+Related jobs:
+* [Any](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
-Needed Blocks: Workbench, Furnace (one per Chef working there)
+## Bedroom
 
-Use: Chef workplace
-### Mineshaft
-Type: Village Structures
+A home for one or more villagers. Here, they will rest through the night (or day, if they're nocturnal) and be safe from mobs. Villagers will be very unhappy if they do not have a bed, so bedrooms are the first step in getting your villagers happier.
 
-Needed Blocks: / 
+Related blocks: 
+* Bed
+* Chair (not implemented yet: in the future, will provide a small happiness bonus from the villagers sitting down and hanging out with their roommates.)
+* Chest (not implemented yet: in the future, will provide a small happiness bonus from letting villagers storing their family heirlooms and other personal belongings.)
 
-Use: Miner Workplace
+Related Jobs:
+* [Any](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
-Special: Needs Stone or Stonelike to Mine and doesn't want a Building
-### Guardpost
-Type: Village Structures
+## Smithy
 
-Needed Blocks: / 
+The Smith's workshop. Here, they will create charcoal, smelt ores, craft sticks, and finally craft tools and armor for all the village to use.
 
-Use: Visit point for Guard on Patroling
+Related Blocks:
+* Anvil
+* Crafting Table
+* Furnace
+* Blast Furnace
 
-Special: No Building just a marker
-### Rancherpen
-Type: Village Structures
+Related Jobs:
+* [Smith](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#smith)
 
-Needed Blocks: / 
+## Kitchen
 
-Use: A place to hold Animals like Cows, Sheep, Pigs, Goats, Chickens
+The Chef's workplace. Here, they will cook all kinds of foods in the furnaces and smokers, and craft other types at their crafting tables. If given the resources, they can even craft such delicacies as cookies, pumpkin pie, and cake.
 
-Special: No Building just fences with the special fence gate
-### Butchery
-Type: Village Structures
+Related Blocks:
+* Crafting Table
+* Furnace
+* Smoker
 
-Needed Blocks: Stonecutter (one per Butcher working there)
+Related Jobs:
+* Chef
 
-Use: Butcher workplace
-## Tip
+## Mineshaft
+
+A long tunnel dug by one of the village's Miners in search of resources.
+
+Related Blocks:
+* None
+
+Related Jobs:
+* [Miner](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#miner)
+
+## Guard Post
+
+A place
+
+Related Blocks:
+* 
+
+Related Jobs:
+* 
+
+## Animal Pen
+
+Description
+
+Related Blocks:
+* 
+
+Related Jobs:
+* 
+
+## Butchery
+
+Description
+
+Related Blocks:
+* 
+
+Related Jobs:
+* 
+
+## Library (WIP)
+
+Description
+
+Related Blocks:
+* 
+
+Related Jobs:
+* 
+
+## School (WIP)
+
+Description
+
+Related Blocks:
+* 
+
+Related Jobs:
+* 
+
+## Tavern (WIP)
+
+Description
+
+Related Blocks:
+* 
+
+Related Jobs:
+* 
