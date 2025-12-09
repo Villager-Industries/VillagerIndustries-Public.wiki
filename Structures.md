@@ -1,18 +1,20 @@
-# Structures
-## General
-Structures are the Base of your Village without them no Profession can work. There are 3 Types of Structures: 
-### Village Structures 
-Village Structures are every Structure you can place multiple Times inside a Village like a Bedroom or a Kitchen (and pretty much every other structure). If you try to place them outside a Village the break.
-### Out Of Village Structures
-Out Of Village Structures are every Structure that can only be placed outside a Village. If you try place them inside a Village they break. The only Structure in this Type is the Townhall
-### Single Village Structures
-Single Village Structures are Village Structures which can only be placed once per Village. If you try place them a second time they break. The only Structure in this Type is the Storageroom
+# Overview
+Structures form the base of your village, and without them, no professions can perform their work. You can even place two structure doors into one building to create a structure that serves both of their functions (such as a kitchen and a butchery in the same room)
 
-## How to use a Token
-You can only buy Structure tokens. Which similar to the profession token needs to be applied before you can use them. For that put the door you wanna use in your offhand and take the token in your mainhand. Then just hold rightclick till the token is consumed. The chosen door should now display the type of structure you applied onto it.
-## Overview
+# Structure rules
+All structures share a set of a few rules. If they are not followed, the structure will not function at all.
+* The maximum size for a structure is 50x50x50 blocks. This means the length of the structure must not be more than 50 blocks in any direction.
+* All structures (with the exception of the town hall) must be placed inside a village.
+* The storage room and town hall cannot be placed inside a village that already has one.
+* The structure must be fully enclosed, with no air blocks connecting it to the outside, as the code cannot tell what is inside or outside the structure if there is gaps.
+* The structure door must open towards the inside of the building, because if it doesn't, the code will consider the outside of the structure to be the inside.
+* Three or more structures cannot be combined into one building.
+* The Kitchen and Smith cannot be combined into one building.
+
+# How to use a Token
+
+
 ### Townhall
-Type: Out Of Village Structures
 
 Needed Blocks: / 
 
@@ -71,14 +73,4 @@ Type: Village Structures
 Needed Blocks: Stonecutter (one per Butcher working there)
 
 Use: Butcher workplace
-## Tips
-### Structurestacking
-By placing 2 Structurdoor into the frame of one building you can create multipurpose buildings like a butchery and a kitchen. That allows for interesting designs.
-
-But some structures cannot be mixed.
- 
-1. 2 Structures of the same type,
-
-2. Kitchen and Smith
-
-3. Any non-Building Structure
+## Tip
