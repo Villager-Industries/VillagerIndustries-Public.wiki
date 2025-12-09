@@ -2,7 +2,7 @@
 
 Villagers are assigned professions through tokens that can be bought from the merchant in your town hall. Once you've bought one, right-click a villager (preferably a nomad) with it in your hand, and they will turn into that profession. All professions need storage to function, and many also require specific tools (detailed below) to do their jobs. When your village is first starting out, you will have to provide the latter yourself. As you get more and more jobs, though, you can establish production chains for your villagers to produce food and tools without any extra input needed from the player.
 
-It is heavily recommended that you start with the lower-level jobs (farmers, lumberjacks, miners) first before moving on to more advanced ones, so that your village can sustain itself. You don't want to spend all your time mining for your blacksmith, you should be spending it building your village. There's no restrictions on what jobs you get first, though.
+It is heavily recommended that you start with the lower-level jobs (farmers, lumberjacks, miners) first before moving on to more advanced ones, so that your village can sustain itself. You don't want to spend all your time mining for your smith, you should be spending it building your village. There's no restrictions on what jobs you get first, though.
 
 Due to the mod's early state, some professions have a "(WIP)" tag. This means they have not been implemented in the game yet, and will be added in future updates!
 
@@ -42,7 +42,7 @@ Tasks:
 * Replant saplings
 
 Provides for: 
-* Blacksmith (provides wood for sticks for making tools, and the logs can be made into charcoal to fuel the smelting of ores)
+* Smith (provides wood for sticks for making tools, and the logs can be made into charcoal to fuel the smelting of ores)
 * Chef (logs can be used as a rudimentary fuel source for cooking food)
 
 Structures needed: None (trees)
@@ -63,7 +63,7 @@ Tasks:
 * Builds bridges to fill in gaps in the mineshaft floor
 
 Provides for:
-* Blacksmith (provides ores to craft into tools and armor)
+* Smith (provides ores to craft into tools and armor)
 * Chef (provides coal to cook food)
 * Enchanter (provides lapis lazuli to enchant with)
 
@@ -78,11 +78,11 @@ Tools needed:
 
 These jobs take the base resources and turn them into finished products for the village to use, such as tools or food.
 
-## Blacksmith
+## Smith
 
 <img width="200" height="200" alt="smith_token" src="https://github.com/user-attachments/assets/977fab02-8b52-4293-a45f-ee50c31baf88" />
 
-Blacksmiths are useful villagers that craft tools for most other professions. While they aren't essential for your village's survival (as you can technically craft all their tools yourself) they are needed for a self-sustaining village.
+Smiths are useful villagers that craft tools for most other professions. While they aren't essential for your village's survival (as you can technically craft all their tools yourself) they are needed for a self-sustaining village.
 
 Tasks:
 * Smelt raw ore into useable metals
@@ -106,7 +106,7 @@ Tools needed:
 * Fuel
 
 Special mechanics:
-* Blacksmith-made tools will have higher durability than player-made ones
+* Smith-made tools will have higher durability than player-made ones
 
 ## Chef
 
