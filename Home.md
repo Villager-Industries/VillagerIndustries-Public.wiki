@@ -4,24 +4,24 @@ In Villager Industries, you build and manage a custom village, where the village
 ## The Town Hall
 To start your village, you will need a Town Hall Token. You will need an emerald block, an iron pickaxe, an iron axe, an iron sword, and an iron shovel. Put all those together in a crafting table, and you will get a town hall token. It's recommended that you find a mountain biome for the resources, as you can get plenty of iron and emeralds in one place there. However, finding a village and going mining also works.
 
-<img width="600" height="600" alt="2025-12-08_16 45 30" src="https://github.com/user-attachments/assets/5f098d74-c7ea-4735-bbaf-0f21cb02ba77" />
+<img width="400" height="400" alt="2025-12-08_16 45 30" src="https://github.com/user-attachments/assets/5f098d74-c7ea-4735-bbaf-0f21cb02ba77" />
 
 _The town hall crafting recipe._
 
 Now that you have your town hall token, you will need to build the town hall itself. It can be any shape or material you want, as long as it is smaller than 50x50x50 and is fully enclosed (see [Structures](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) for more detailed info). Once you have built your town hall, put your town hall token in your main hand and any door in your offhand. Then, right click until the town hall token disappears. A door will appear in an empty slot; place it in the opening. _**Make sure the door opens towards the inside of the town hall, or it will not work!**_ If you have done everything correctly, green particles should appear around the town hall every few seconds, and a trader will spawn inside selling all the profession and structure tokens you will need to grow your village.
 
-<img width="600" height="600" alt="2025-12-07_22 04 33" src="https://github.com/user-attachments/assets/e6e33d48-fe4e-4bd5-bceb-f56479871eaa" />
+<img width="400" height="400" alt="2025-12-07_22 04 33" src="https://github.com/user-attachments/assets/e6e33d48-fe4e-4bd5-bceb-f56479871eaa" />
 
 _A fully functional town hall._
 
-<img width="600" height="600" alt="2025-12-08_16 11 00" src="https://github.com/user-attachments/assets/039e2af8-15fd-42fa-ab9f-f9e02d79422e" />
+<img width="400" height="400" alt="2025-12-08_16 11 00" src="https://github.com/user-attachments/assets/039e2af8-15fd-42fa-ab9f-f9e02d79422e" />
 
 _The village trader UI, containing all the job and structure tokens._
 
 ## Storage
 Next, you will need to place the most important [structure](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) of your village: the storage room. Interact with the trader inside the town hall, and purchase the storage room token. Gather more emeralds if you don't have enough. Follow the same steps as the town hall, creating the door and the building. Then, place chests inside for your villagers to use. It's recommended to also place a crafting table inside, in case your villagers ever need to craft makeshift wooden tools.
 
-<img width="600" height="600" alt="2025-12-07_22 28 29" src="https://github.com/user-attachments/assets/e7ca2df9-3954-4163-8f81-eef53c8e0cf6" /> <img width="600" height="600" alt="2025-12-07_22 29 55" src="https://github.com/user-attachments/assets/e271c157-fb6a-47f6-8ca4-863e8e639382" />
+<img width="400" height="400" alt="2025-12-07_22 28 29" src="https://github.com/user-attachments/assets/e7ca2df9-3954-4163-8f81-eef53c8e0cf6" /> <img width="400" height="400" alt="2025-12-07_22 29 55" src="https://github.com/user-attachments/assets/e271c157-fb6a-47f6-8ca4-863e8e639382" />
 
 _A fully functional storage room, including an interior photo._
 
@@ -30,7 +30,7 @@ _A fully functional storage room, including an interior photo._
 Once you have your storage set up, you will need some workers. By now, some nomads will have arrived, and will be waiting near the town hall. Buy a [farmer](https://github.com/Poseidonianer/Villager-Industries/wiki/Professions#farmer) token from the trader, and right click the nomad with it. The nomad is now part of your village, and a farmer.
 Clear a patch of land nearby, turn it all into farmland, and plant any crop. (Note: melons, pumpkins, sugarcane and cocoa beans are currently unsupported). Then, craft another hoe and place it in storage or in the farmer's inventory (accessible by right clicking them). Now, once the crops are fully grown, the farmer will harvest them, hoe the soil if it's damaged, and replant the seeds. The farmer will take the harvested crops to storage. You now have food production!
 
-<img width="600" height="600" alt="2025-12-08_16 08 57" src="https://github.com/user-attachments/assets/93dc2a9b-2ceb-4428-957e-c3c535c9a02a" />
+<img width="400" height="400" alt="2025-12-08_16 08 57" src="https://github.com/user-attachments/assets/93dc2a9b-2ceb-4428-957e-c3c535c9a02a" />
 
 _Functional farmland and a farmer waiting to harvest._
 
