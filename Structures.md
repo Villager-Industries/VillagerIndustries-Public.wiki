@@ -139,9 +139,9 @@ Related Blocks:
 * Crafting Table
 
 Related Jobs:
-* Enchanter
-* Librarian
-* All villagers
+* [Enchanter](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#enchanter)
+* [Librarian](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#librarian)
+* [All](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
 ## School (WIP)
 
@@ -153,8 +153,8 @@ Related Blocks:
 * Bookshelf
 
 Related Jobs:
-* Teacher
-* Child
+* [Teacher](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#teacher)
+* [Child](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#child)
 
 ## Tavern (WIP)
 
@@ -165,8 +165,8 @@ Related Blocks:
 * Chair
 
 Related Jobs:
-* Bard
-* All Villagers
+* [Bard](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#bard)
+* [All](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
 ## Town Square (WIP)
 
@@ -177,8 +177,8 @@ Related Blocks:
 * Chair
 
 Related Jobs:
-* Bard
-* All Villagers
+* [Bard](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#bard)
+* [All](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
 Special Mechanics:
 * Instead of an enclosed structure area, it creates a 20x20x20 block cube where villagers will gossip in.
