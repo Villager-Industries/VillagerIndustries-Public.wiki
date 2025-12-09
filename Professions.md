@@ -4,9 +4,6 @@ Villagers are assigned professions through tokens that can be bought from the me
 
 It is heavily recommended that you start with the lower-level jobs (farmers, lumberjacks, miners) first before moving on to more advanced ones, so that your village can sustain itself. You don't want to spend all your time mining for your blacksmith, you should be spending it building your village. There's no restrictions on what jobs you get first, though.
 
-# Profession Info
-Descriptions, mechanics, and interactions of all the jobs can be found below.
-
 Due to the mod's early state, some professions have a "(WIP)" tag. This means they have not been implemented in the game yet, and will be added in future updates!
 
 # Laborer jobs
