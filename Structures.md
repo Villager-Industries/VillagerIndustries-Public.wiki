@@ -20,13 +20,14 @@ Then, hold the token in your main hand and hold a regular door in your offhand. 
 
 ## Town Hall
 
-The center of your village and the home of the [village trader.](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader)
+The center of your village and the home of the [village trader.](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader) Nomads will also wait here while visiting the village.
 
 Related blocks: 
 * None
 
 Related Jobs:
 * [Village Trader](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader)
+* [Walker](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#walker)
 
 ## Storage
 
@@ -74,74 +75,110 @@ Related Blocks:
 * Smoker
 
 Related Jobs:
-* Chef
+* [Chef](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#chef)
 
 ## Mineshaft
 
 A long tunnel dug by one of the village's Miners in search of resources.
 
 Related Blocks:
-* None
+* Stone
+* Most ores
 
 Related Jobs:
 * [Miner](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#miner)
 
+Special Mechanics:
+* Can be longer than 50 blocks, as it expands itself
+
 ## Guard Post
 
-A place
+A place where guards have been ordered to position themselves. This is best placed in an area where guards can both see monsters and get to them quickly.
 
 Related Blocks:
-* 
+* None
 
 Related Jobs:
-* 
+* [Sword Guard](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#sword-guard)
+* [Archer Guard](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#archer-guard)
+
+Special Mechanics:
+* Has no restrictions on where it can be placed other than that it needs to be inside the village.
 
 ## Animal Pen
 
-Description
+A place where animals are kept in captivity for breeding, butchering, and resource-collection purposes.
 
 Related Blocks:
-* 
+* Fence
+* Fence Gate
 
 Related Jobs:
-* 
+* [Rancher](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#rancher)
+
+Special Mechanics:
+* Does not need to be fully enclosed like indoor structures, only needs a fence surrounding an area
 
 ## Butchery
 
-Description
+The Butchery is where the butcher takes the animals to be killed and cut up into _fresh meat._
 
 Related Blocks:
-* 
+* Stonecutter
 
 Related Jobs:
-* 
+* [Butcher](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#butcher)
 
 ## Library (WIP)
 
-Description
+The library serves multiple purposes. Villagers will come here to read, slightly increasing their happiness and intelligence. The Enchanter enchants gear and applies enchanted books here. The Librarian also crafts books and finds lost enchanted books.
 
 Related Blocks:
-* 
+* Bookshelf
+* Enchanting Table
+* Crafting Table
 
 Related Jobs:
-* 
+* Enchanter
+* Librarian
+* All villagers
 
 ## School (WIP)
 
-Description
+The School is where children go every day to increase their intelligence and learn new skills. Teachers will use books, paper, and hands-on experience to teach the kids to the best of their ability. Children will gain intelligence faster if bookshelves are present.
 
 Related Blocks:
-* 
+* Chair
+* Lectern
+* Bookshelf
 
 Related Jobs:
-* 
+* Teacher
+* Child
 
 ## Tavern (WIP)
 
-Description
+A place for all villagers to hang out, drink ale, and party after a long day of work.
 
 Related Blocks:
-* 
+* Note Block
+* Chair
 
 Related Jobs:
-* 
+* Bard
+* All Villagers
+
+## Town Square (WIP)
+
+The Town Square is a place for all villagers to come gossip and hang out. It is similar to the tavern, but is a lot cheaper to build, doesn't need to be indoors, and doesn't give as much happiness.
+
+Related Blocks:
+* Bell
+* Chair
+
+Related Jobs:
+* Bard
+* All Villagers
+
+Special Mechanics:
+* Instead of an enclosed structure area, it creates a 20x20x20 block cube where villagers will gossip in.
