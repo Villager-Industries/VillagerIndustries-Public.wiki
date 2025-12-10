@@ -10,7 +10,8 @@ _The town hall crafting recipe._
 
 ## Creating a Townhall-Door
 Now that you have your town hall token you need to turn it into a door, To do that just put the token in your main hand and put the door you wanna use in your offhand. Then just rightclick till the token is used. The door should now also display Townhall
-<img width="400" height="400" alt="townhall-door" src="https://github.com/user-attachments/assets/47e57f3c-5b6d-4d1c-a6c8-49898c4450c0" />
+
+<img width="400" height="400" alt="townhall-door" src="https://github.com/user-attachments/assets/47e57f3c-5b6d-4d1c-a6c8-49898c4450c0"/>
 
 _A complete townhall-door_
 ## Creating a Village
