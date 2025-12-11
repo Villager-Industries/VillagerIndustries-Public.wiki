@@ -1,10 +1,10 @@
 # Overview
 
-Villagers are assigned professions through tokens that can be bought from the merchant in your town hall. Once you've bought one, right-click a villager (preferably a nomad) with it in your hand, and they will turn into that profession. All professions need storage to function, and many also require specific tools (detailed below) to do their jobs. When your village is first starting out, you will have to provide the latter yourself. As you get more and more jobs, though, you can establish production chains for your villagers to produce food and tools without any extra input needed from the player.
+* Villagers are assigned professions through tokens that can be bought from the merchant in your town hall. Once you've bought one, right-click a villager (preferably a nomad) with it in your hand, and they will turn into that profession. All professions need storage to function, and many also require specific tools (detailed below) to do their jobs. When your village is first starting out, you will have to provide the latter yourself. As you get more and more jobs, though, you can establish production chains for your villagers to produce food and tools without any extra input needed from the player.
 
-It is heavily recommended that you start with the lower-level jobs (farmers, lumberjacks, miners) first before moving on to more advanced ones, so that your village can sustain itself. You don't want to spend all your time mining for your smith, you should be spending it building your village. There's no restrictions on what jobs you get first, though.
+* It is heavily recommended that you start with the lower-level jobs (farmers, lumberjacks, miners) first before moving on to more advanced ones, so that your village can sustain itself. You don't want to spend all your time mining for your smith, you should be spending it building your village. There's no restrictions on what jobs you get first, though.
 
-Due to the mod's early state, some professions have a "(WIP)" tag. This means they have not been implemented in the game yet, and will be added in future updates!
+* Due to the mod's early state, some professions have a "(WIP)" tag. This means they have not been implemented in the game yet, and will be added in future updates!
 
 # Laborer jobs
 This category of jobs provides the base resources for all other jobs to use. Many other jobs cannot function without them, and they are the backbone of your village.
