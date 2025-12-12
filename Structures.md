@@ -18,6 +18,8 @@ First, buy the structure token you want from the village trader inside your town
 
 Then, hold the token in your main hand and hold a regular door in your offhand. The door can be any type, and the structure door will take its appearance. Then, hold right click (or whatever your Use Item key is bound to) until the token and door disappear. The door will reappear in an empty slot, and you can then place it down in the opening into your structure. Make sure your structure follows the rules detailed above, though!
 
+If you have misplaced a structure door, want to move it to a different room, change its appearance, etcetera, just break the door. The door and structure token will drop as items, and you can recombine and replace them as needed!
+
 ## Town Hall
 
 The center of your village and the home of the [village trader.](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader) Nomads will also wait here while visiting the village.
