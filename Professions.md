@@ -221,7 +221,7 @@ Tools needed:
 Special mechanics:
 * Nocturnal (Their schedule is inverted, meaning they will wake up at night and sleep during the day)
 
-## Cleric
+## Cleric (May be subject to rework soon)
 
 <img width="200" height="200" alt="cleric_token" src="https://github.com/user-attachments/assets/d9954c21-1b0a-4c20-ba75-6d5e0241071e" />
 
