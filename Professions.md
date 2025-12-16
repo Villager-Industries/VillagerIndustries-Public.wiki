@@ -281,7 +281,7 @@ Structures needed:
 
 Tools needed: None
 
-## Teacher (WIP)
+## Teacher
 Teachers are best used in developed villages. They will use paper, books, and words to gradually increase the intelligence of the village children throughout their day. They may even take the children on a field trip to watch the adult villagers do their jobs, giving them early experience.
 
 Tasks:
@@ -343,11 +343,11 @@ Tools needed:
 # Miscellaneous Villagers
 These types of villagers aren't professions and can't be assigned to a villager via tokens, but still serve a purpose.
 
-## Child (WIP)
+## Child
 A child who was born in your village. Hopefully, they are going to school and gaining intelligence, so that they can be useful to the village once they reach adulthood.
 
-## Nitwit (WIP)
-Can only be obtained when a Child grows up. These villagers are waiting to be assigned a job, and will not produce anything. When they are assigned a job, their starting skill in that job will be equal to half of their Intelligence value, meaning it's very useful to educate your children!
+## Jobless
+Can only be obtained when a Child grows up. These villagers are waiting to be assigned a job, and will not produce anything. However, they will still eat up your resources, so you should be sure to find them work soon!
 
 ## Walker
 A wandering villager with no home, visiting your village and wanting to join. Maybe they were exiled from another village, or it was destroyed. You can recruit them by right clicking them with a profession token.
