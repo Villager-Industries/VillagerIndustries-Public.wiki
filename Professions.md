@@ -11,7 +11,7 @@ This category of jobs provides the base resources for all other jobs to use. Man
 
 ## Farmer
 
-<img width="200" height="200" alt="farmer_token" src="https://github.com/user-attachments/assets/b83a4c22-6ad9-4b02-a002-891efa216a95" />
+<img width="200" height="200" alt="farmer_token" src="https://github.com/user-attachments/assets/1c828142-ac98-447e-92ab-2d902a5f079b" />
 
 Farmers are the backbone of your village's food production, and your villagers will likely starve without them. They will automatically harvest crops, re-till damaged soil, then replant the seeds they gathered for the next harvest.
 
