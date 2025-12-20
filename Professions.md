@@ -9,7 +9,7 @@
 # Laborer jobs
 This category of jobs provides the base resources for all other jobs to use. Many other jobs cannot function without them, and they are the backbone of your village.
 
-## Farmer
+## Farmer 
 
 <img width="200" height="200" alt="farmer_token" src="https://github.com/user-attachments/assets/1c828142-ac98-447e-92ab-2d902a5f079b" />
 
