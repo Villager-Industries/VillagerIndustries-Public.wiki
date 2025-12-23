@@ -145,7 +145,7 @@ Related Jobs:
 * [Librarian](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#librarian)
 * [All](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
-## School (WIP)
+## School
 
 The School is where children go every day to increase their intelligence and learn new skills. Teachers will use books, paper, and hands-on experience to teach the kids to the best of their ability. Children will gain intelligence faster if bookshelves are present.
 
