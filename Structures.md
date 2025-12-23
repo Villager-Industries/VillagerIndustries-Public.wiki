@@ -6,8 +6,8 @@ All structures share a set of a few rules. If they are not followed, the structu
 * The maximum size for a structure is 50x50x50 blocks. This means the length of the structure must not be more than 50 blocks in any direction.
 * All structures (with the exception of the town hall) must be placed inside a village.
 * The storage room and town hall cannot be placed inside a village that already has one.
-* The structure must be fully enclosed, with no air blocks connecting it to the outside, as the code cannot tell what is inside or outside the structure if there is gaps.
-* The structure door must open towards the inside of the building, because if it doesn't, the code will consider the outside of the structure to be the inside.
+* The structure must be fully enclosed, with no air blocks connecting it to the outside.
+* The structure door must open towards the inside of the building.
 * Three or more structures cannot be combined into one building.
 * The Kitchen and Smith cannot be combined into one building.
 
