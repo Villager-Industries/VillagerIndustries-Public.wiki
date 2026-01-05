@@ -5,10 +5,9 @@ Structures form the base of your village, and without them, no [professions](htt
 All structures share a set of a few rules. If they are not followed, the structure will not function at all.
 * The maximum size for a structure is 50x50x50 blocks. This means the length of the structure must not be more than 50 blocks in any direction.
 * All structures (with the exception of the town hall) must be placed inside a village.
-* The storage room and town hall cannot be placed inside a village that already has one.
+* The storage room and town hall can't be placed inside a village that already has one.
 * The structure must be fully enclosed, with no air blocks connecting it to the outside.
 * The structure door must open towards the inside of the building.
-* Three or more structures cannot be combined into one building.
 * The Kitchen and Smith cannot be combined into one building.
 
 # How to use a Token
