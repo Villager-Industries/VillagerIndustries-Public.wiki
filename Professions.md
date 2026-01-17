@@ -246,7 +246,7 @@ Special mechanics:
 
 ## Bard (WIP)
 
-
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/343ee3d1-626e-4b1d-bf4d-4c749a504fd4" />
 
 Bards are great at keeping your villagers happy. They play great songs throughout the village, which villagers like listening to. They also serve drinks and play music in the tavern.
 
@@ -311,7 +311,7 @@ Tools needed:
 
 ## Enchanter (WIP)
 
-
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/fee00edf-5e25-42f8-95c0-13448d48f535" />
 
 Enchanters can improve the efficiency of all tool-using villagers. They will take basic gear and apply a random enchantment to it, using some lapis lazuli in the process. They may also apply enchanted books to gear if they are placed inside the village storage.
 
@@ -335,7 +335,7 @@ Tools needed:
 
 ## Librarian (WIP)
 
-
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/b4c1bfda-1e8c-4e67-84e1-d4347d29bfae" />
 
 Librarians fill a few niche roles in your village. They will craft paper and books, which are then used by the teacher and enchanter. They will help villagers visiting the library find a good book to read, giving a higher happiness and intelligence bonus than usual. Occasionally, they may even find a lost enchanted book hidden among the shelves. These books are from failed experiments, and contain custom enchantments that are similar to existing ones but have a unique upside and downside. The Enchanter can apply these books to gear as normal.
 
@@ -377,7 +377,13 @@ Can only be obtained when a Child grows up. These villagers are waiting to be as
 A wandering villager with no home, visiting your village and wanting to join. Maybe they were exiled from another village, or it was destroyed. You can recruit them by right clicking them with a profession token.
 
 ## Wandering Merchant
+
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/c5aa2b94-946f-4e5a-a2d0-754111bdeec8" />
+
 Necessary to grow your village, as they are your main source of emeralds. They will come every day with randomized trades based on what professions your villagers have.
 
 ## Village Trader
+
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/e31b9379-c5e3-42e2-a7d4-9e76594175f3" />
+
 Necessary to buy all profession and structure tokens. They will just hang out in the town hall, waiting for you to trade with them.
