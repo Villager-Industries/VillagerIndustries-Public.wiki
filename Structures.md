@@ -21,6 +21,8 @@ If you have misplaced a structure door, want to move it to a different room, cha
 
 ## Town Hall
 
+<img width="200" height="200" alt="townhall" src="https://github.com/user-attachments/assets/878bd01c-2084-4f04-aa3b-f6bda3126a49" />
+
 The center of your village and the home of the [village trader.](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#village-trader) Nomads will also wait here while visiting the village.
 
 Related blocks: 
@@ -31,6 +33,8 @@ Related Jobs:
 * [Walker](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#walker)
 
 ## Storage
+
+<img width="200" height="200" alt="storage" src="https://github.com/user-attachments/assets/978b0dd9-269a-4c5e-87b5-35dee16713c7" />
 
 The second most important structure in your village: the communal storage. Villagers will come here to store all the products of their work here, as well as take whatever food and equipment they need.
 
@@ -43,7 +47,9 @@ Related jobs:
 
 ## Bedroom
 
-A home for one or more villagers. Here, they will rest through the night (or day, if they're nocturnal) and be safe from mobs. Villagers will be very unhappy if they do not have a bed, so bedrooms are the first step in getting your villagers happier.
+<img width="200" height="200" alt="bedroom" src="https://github.com/user-attachments/assets/869f753a-dd29-4913-a61f-7d30cef078fc" />
+
+A home for one or more villagers. Here, they will rest through the night (or day, if they're nocturnal) and be safe from mobs. Villagers will be both vulnerable to mobs and very unhappy if they do not have a bed, so bedrooms are essential in your villagers' safety and happiness.
 
 Related blocks: 
 * Bed
@@ -54,6 +60,8 @@ Related Jobs:
 * [Any](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
 ## Smithy
+
+<img width="200" height="200" alt="smithy" src="https://github.com/user-attachments/assets/87e37ad6-9211-4139-8cb5-3f2fc7c9fb11" />
 
 The Smith's workshop. Here, they will create charcoal, smelt ores, craft sticks, and finally craft tools and armor for all the village to use.
 
@@ -68,6 +76,8 @@ Related Jobs:
 
 ## Kitchen
 
+<img width="200" height="200" alt="kitchen" src="https://github.com/user-attachments/assets/075c4fbe-23c1-4457-956b-226a30c9ac21" />
+
 The Chef's workplace. Here, they will cook all kinds of foods in the furnaces and smokers, and craft other types at their crafting tables. If given the resources, they can even craft such delicacies as cookies, pumpkin pie, and cake.
 
 Related Blocks:
@@ -79,6 +89,8 @@ Related Jobs:
 * [Chef](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#chef)
 
 ## Mineshaft
+
+<img width="200" height="200" alt="mineshaft" src="https://github.com/user-attachments/assets/f99e5860-0fbe-4396-88c6-758467c8a5f5" />
 
 A long tunnel dug by one of the village's Miners in search of resources.
 
@@ -94,6 +106,8 @@ Special Mechanics:
 
 ## Guard Post
 
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/203daf00-7695-4d0d-8dd5-7a6a8462783b" />
+
 A place where guards have been ordered to position themselves. This is best placed in an area where guards can both see monsters and get to them quickly.
 
 Related Blocks:
@@ -107,6 +121,8 @@ Special Mechanics:
 * Has no restrictions on where it can be placed other than that it needs to be inside the village.
 
 ## Animal Pen
+
+<img width="200" height="200" alt="rancherpen" src="https://github.com/user-attachments/assets/8dbd3096-417b-422b-bcc2-7f6c44c1498b" />
 
 A place where animals are kept in captivity for breeding, butchering, and resource-collection purposes.
 
@@ -122,6 +138,8 @@ Special Mechanics:
 
 ## Butchery
 
+<img width="200" height="200" alt="butchery" src="https://github.com/user-attachments/assets/346ddc5f-4e6a-4a40-a560-8e406b33954f" />
+
 The Butchery is where the butcher takes the animals to be killed and cut up into _fresh meat._
 
 Related Blocks:
@@ -131,6 +149,8 @@ Related Jobs:
 * [Butcher](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions#butcher)
 
 ## Library (WIP)
+
+<img width="200" height="200" alt="library" src="https://github.com/user-attachments/assets/757d4d80-a365-48ce-803d-aae28941c90b" />
 
 The library serves multiple purposes. Villagers will come here to read, slightly increasing their happiness and intelligence. The Enchanter enchants gear and applies enchanted books here. The Librarian also crafts books and finds lost enchanted books.
 
@@ -146,6 +166,8 @@ Related Jobs:
 
 ## School
 
+<img width="200" height="200" alt="school" src="https://github.com/user-attachments/assets/e95400b5-94e4-49d5-957e-52db5180e51b" />
+
 The School is where children go every day to increase their intelligence and learn new skills. Teachers will use books, paper, and hands-on experience to teach the kids to the best of their ability. Children will gain intelligence faster if bookshelves are present.
 
 Related Blocks:
@@ -159,6 +181,8 @@ Related Jobs:
 
 ## Tavern (WIP)
 
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/634a66f7-f32f-4841-a4f5-93b0224bda6f" />
+
 A place for all villagers to hang out, drink ale, and party after a long day of work.
 
 Related Blocks:
@@ -170,6 +194,8 @@ Related Jobs:
 * [All](https://github.com/Villager-Industries/VillagerIndustries-Public/wiki/Professions)
 
 ## Town Square (WIP)
+
+<img width="200" height="200" alt="nitwit_token" src="https://github.com/user-attachments/assets/4ad202b2-dae0-46c1-b63b-64dd2f8ebb2a" />
 
 The Town Square is a place for all villagers to come gossip and hang out. It is similar to the tavern, but is a lot cheaper to build, doesn't need to be indoors, and doesn't give as much happiness.
 
