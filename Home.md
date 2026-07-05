@@ -14,7 +14,11 @@ To start your village, you will need a Town Hall Token. You will need an emerald
 _The town hall token crafting recipe._
 
 ### Creating a Structure Door
-Before you can do anything with (most) structure tokens, you will need to craft them into a door. To do this, put the token in your main hand and the door you want to use in your off-hand. Then, right click until the token and door disappear. The structure door will appear in an empty slot in your inventory, taking the appearance of the door you put in your offhand. You can do this with mostly any structure token and any door. So, following the same steps as with other structures - taking the town hall token in your main hand and a door in your off-hand - craft a town hall door. If you have done everything correctly, the door will display the structure type when you hover over it with your cursor (as seen below) and you can move onto the next step.
+~~Before you can do anything with (most) structure tokens, you will need to craft them into a door. To do this, put the token in your main hand and the door you want to use in your off-hand. Then, right click until the token and door disappear. The structure door will appear in an empty slot in your inventory, taking the appearance of the door you put in your offhand. You can do this with mostly any structure token and any door. So, following the same steps as with other structures - taking the town hall token in your main hand and a door in your off-hand - craft a town hall door. If you have done everything correctly, the door will display the structure type when you hover over it with your cursor (as seen below) and you can move onto the next step.~~
+
+In newer versions, simply right-click a door or horizontal facing object (shift r-click if it is interactable). If the structure is built incorrectly, you will see a flaming border around its last known size.
+***
+
 
 <img width="400" height="400" alt="townhall-door" src="https://github.com/user-attachments/assets/47e57f3c-5b6d-4d1c-a6c8-49898c4450c0"/>
 
