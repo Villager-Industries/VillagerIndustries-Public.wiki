@@ -224,7 +224,7 @@ Tools needed:
 Special mechanics:
 * Nocturnal (Their schedule is inverted, meaning they will wake up at night and sleep during the day)
 
-## Cleric (May be subject to rework soon)
+## Cleric
 
 <img width="200" height="200" alt="cleric_token" src="https://github.com/user-attachments/assets/fadd51f8-33fd-4545-b406-02b7a579d618" />
 
@@ -352,7 +352,7 @@ Provides for:
 Structures needed:
 * Library
 Tools needed:
-* Paper
+* Paper, or sugarcane to craft it
 * Leather
 
 # Miscellaneous Villagers
