@@ -19,11 +19,6 @@ _The town hall token crafting recipe._
 In newer versions, simply right-click a door or horizontal facing object (shift r-click if it is interactable). If the structure is built incorrectly, you will see a flaming border around its last known size.
 ***
 
-
-<img width="400" height="400" alt="townhall-door" src="https://github.com/user-attachments/assets/47e57f3c-5b6d-4d1c-a6c8-49898c4450c0"/>
-
-_A correctly-made town hall door._
-
 ### Creating a Village
 And now, the final step in starting your village - building the town hall itself. It can be any shape or material you want, as long as it is smaller than 50x50x50 and is fully enclosed (see [Structures](https://github.com/Poseidonianer/Villager-Industries/wiki/Structures) for more detailed info, including the other rules structures need to follow). Once you have built your town hall, place your functional town hall door in an opening. **_Make sure the door opens towards the inside of the town hall, or it will not work!_** If you have done everything correctly, green particles should appear around the town hall every few seconds, and a trader will spawn inside selling all the profession and structure tokens you will need to grow your village.
 
